@@ -78,9 +78,9 @@ AREAS = [
         ],
     },
     {
-        "chave": "saude-mental", "nome": "Saúde mental", "icone": "mente",
-        "curta": "Acolhimento e cuidado médico para as emoções, com escuta sem julgamento e acompanhamento próximo.",
-        "intro": "Ansiedade, tristeza persistente, insônia, sensação de esgotamento: o sofrimento emocional também é assunto de saúde, e merece ser tratado com seriedade e delicadeza. A consulta é um espaço seguro para falar do que você sente, entender o que está acontecendo e decidir, juntos, os próximos passos do cuidado.",
+        "chave": "saude-mental", "nome": "Saúde mental e psiquiatria", "icone": "mente",
+        "curta": "Atendimento em psiquiatria e cuidado médico para as emoções, com escuta sem julgamento e acompanhamento próximo.",
+        "intro": "Ansiedade, tristeza persistente, insônia, sensação de esgotamento: o sofrimento emocional também é assunto de saúde, e merece ser tratado com seriedade e delicadeza. Na Kramer, o atendimento em psiquiatria é feito pela Dra. Lorena, pós-graduada em Psiquiatria pelo Hospital Israelita Albert Einstein. A consulta é um espaço seguro para falar do que você sente, entender o que está acontecendo e decidir, juntos, os próximos passos do cuidado.",
         "para_quem": [
             "Quem convive com ansiedade, preocupação constante ou crises",
             "Quem sente desânimo, tristeza ou cansaço que não passam",
@@ -90,7 +90,7 @@ AREAS = [
         "como": [
             "Escuta cuidadosa, no seu tempo e sem julgamentos",
             "Avaliação clínica integral, de corpo e mente",
-            "Plano de cuidado e, quando necessário, tratamento médico",
+            "Avaliação psiquiátrica e plano de cuidado, com tratamento medicamentoso quando indicado",
             "Encaminhamento para psicoterapia e outros profissionais, se indicado",
         ],
     },
@@ -187,7 +187,7 @@ def rodape():
 <div class="rodape__grade">
 <div>
 <img class="rodape__logo" src="/assets/img/logo-kramer-claro.png" alt="Kramer Saúde Integrada" width="750" height="487">
-<p>Emagrecimento, saúde mental e medicina integrativa em Teresópolis, com atendimento presencial e por telemedicina.</p>
+<p>Emagrecimento, saúde mental, psiquiatria e medicina integrativa em Teresópolis, com atendimento presencial e por telemedicina.</p>
 <div class="redes">
 <a href="https://www.instagram.com/{c['instagram_clinica']}/" target="_blank" rel="noopener" aria-label="Instagram da clínica">{icone("insta")}</a>
 <a href="{LINK_WHATS}" target="_blank" rel="noopener" aria-label="WhatsApp da clínica">{icone("whats")}</a>
@@ -296,7 +296,7 @@ def pagina_inicio():
 
     return cabeca(
         "Clínica Kramer Saúde Integrada | Emagrecimento e saúde mental em Teresópolis",
-        "Emagrecimento, saúde mental e medicina integrativa com a Dra. Lorena Kramer em Teresópolis, RJ. Consultas presenciais e por telemedicina. Agende online.",
+        "Emagrecimento, saúde mental, psiquiatria e medicina integrativa com a Dra. Lorena Kramer em Teresópolis, RJ. Consultas presenciais e por telemedicina. Agende online.",
         "index.html",
     ) + topo("index.html") + f"""
 <section class="hero">
@@ -324,7 +324,7 @@ def pagina_inicio():
 
 <section class="faixa" aria-label="Diferenciais">
 <div class="container faixa__grade">
-<div class="faixa__item">{icone("escuta")}<div><h3>Formação sólida</h3><p>Medicina de Família e Comunidade pela UNIFESP e pós-graduação no Albert Einstein (SP).</p></div></div>
+<div class="faixa__item">{icone("escuta")}<div><h3>Formação sólida</h3><p>Medicina de Família e Comunidade pela UNIFESP e pós-graduação em Psiquiatria no Albert Einstein (SP).</p></div></div>
 <div class="faixa__item">{icone("folha")}<div><h3>Corpo e mente juntos</h3><p>Emagrecimento e saúde emocional tratados na mesma conversa, com tempo para ouvir.</p></div></div>
 <div class="faixa__item">{icone("agenda")}<div><h3>Agendamento simples</h3><p>Online ou pelo WhatsApp {CLINICA['whatsapp_exibir']}, presencial ou por vídeo.</p></div></div>
 </div>
@@ -355,7 +355,7 @@ def pagina_inicio():
 <p class="lead">Médica com formação em Medicina de Família e Comunidade, Lorena acredita em um cuidado que começa pela escuta. Na Kramer, ela reúne a ciência da medicina de família e o olhar integrativo para acompanhar cada pessoa por inteiro, com proximidade e sem pressa.</p>
 <ul class="credenciais">
 <li><span>Formação</span><span>Medicina de Família e Comunidade, UNIFESP</span></li>
-<li><span>Pós-graduação</span><span>Hospital Israelita Albert Einstein (SP)</span></li>
+<li><span>Pós-graduação</span><span>Psiquiatria, Hospital Israelita Albert Einstein (SP)</span></li>
 <li><span>Registro</span><span>{CLINICA['crm']} · Responsável técnica</span></li>
 </ul>
 <div class="botoes">
@@ -432,7 +432,7 @@ def pagina_especialidades():
 </article>"""
     return cabeca(
         "Especialidades | Clínica Kramer Saúde Integrada",
-        "Emagrecimento, saúde mental e medicina integrativa e de família em Teresópolis, RJ. Conheça cada área de cuidado da Clínica Kramer.",
+        "Emagrecimento, saúde mental e psiquiatria, medicina integrativa e de família em Teresópolis, RJ. Conheça cada área de cuidado da Clínica Kramer.",
         "especialidades.html",
     ) + topo("especialidades.html") + topo_pagina(
         "Especialidades",
@@ -465,7 +465,7 @@ def pagina_especialidades():
 def pagina_equipe():
     return cabeca(
         "Equipe | Dra. Lorena Kramer | Clínica Kramer Saúde Integrada",
-        "Conheça a Dra. Lorena Kramer, responsável técnica da Clínica Kramer Saúde Integrada em Teresópolis. Formação em Medicina de Família e Comunidade pela UNIFESP.",
+        "Conheça a Dra. Lorena Kramer, responsável técnica da Clínica Kramer Saúde Integrada em Teresópolis. Formação em Medicina de Família e Comunidade pela UNIFESP e pós-graduação em Psiquiatria pelo Albert Einstein.",
         "equipe.html",
     ) + topo("equipe.html") + topo_pagina(
         "Equipe",
@@ -483,14 +483,14 @@ def pagina_equipe():
 <h2>Dra. Lorena Kramer</h2>
 <p class="perfil__cargo">Médica · {CLINICA['crm']}</p>
 <div class="perfil__bio">
-<p>Sou médica com formação em Medicina de Família e Comunidade pela UNIFESP e pós-graduada pelo Hospital Israelita Albert Einstein, em São Paulo. Escolhi a medicina de família porque acredito em cuidar da pessoa inteira, e não apenas de um sintoma.</p>
+<p>Sou médica com formação em Medicina de Família e Comunidade pela UNIFESP e pós-graduada em Psiquiatria pelo Hospital Israelita Albert Einstein, em São Paulo. Escolhi a medicina de família porque acredito em cuidar da pessoa inteira, e não apenas de um sintoma.</p>
 <p>No consultório, percebi que o peso e as emoções quase sempre caminham juntos. Por isso fundei a Kramer: um lugar onde há tempo para ouvir, onde ninguém é julgado e onde cada plano de cuidado é construído junto com quem está sendo cuidado.</p>
 <p>Meu trabalho une a ciência da medicina a um olhar integrativo, que inclui alimentação, sono, movimento, emoções e rotina. O objetivo é sempre o mesmo: um caminho possível, sustentável e feito para a sua vida.</p>
 </div>
 <ul class="credenciais">
 <li><span>Formação</span><span>Medicina de Família e Comunidade, UNIFESP</span></li>
-<li><span>Pós-graduação</span><span>Hospital Israelita Albert Einstein (SP)</span></li>
-<li><span>Áreas</span><span>Emagrecimento, saúde mental, medicina integrativa e de família</span></li>
+<li><span>Pós-graduação</span><span>Psiquiatria, Hospital Israelita Albert Einstein (SP)</span></li>
+<li><span>Áreas</span><span>Emagrecimento, saúde mental e psiquiatria, medicina integrativa e de família</span></li>
 <li><span>Registro</span><span>{CLINICA['crm']}</span></li>
 </ul>
 <div class="botoes">
